@@ -7,5 +7,9 @@ Despliegue de la aplicacion tanto en netlify como en GitHuPages, ademas del codi
 <img width="2552" height="1341" alt="Captura de pantalla 2026-04-13 224656" src="https://github.com/user-attachments/assets/144bd335-10cd-42c3-9370-66663d2bc02c" />
 <img width="2558" height="1347" alt="Captura de pantalla 2026-04-13 224708" src="https://github.com/user-attachments/assets/758f441e-818d-42f0-80e2-e0afe307a57b" />
 
+**Codigo QR para facil acceso:**
+<img width="3000" height="3897" alt="frame" src="https://github.com/user-attachments/assets/e5e178b8-10b1-4da3-8268-f6b691265254" />
+
+
 
 
